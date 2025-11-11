@@ -1,2 +1,2 @@
 # mini-ml-cloud
-Mini plateforme d’apprentissage automatique Cloud-native
+Mini plateforme d’apprentissage en ligne Cloud-native
